@@ -70,9 +70,9 @@ I’m a results-driven Backend Developer with 7+ years of hands-on experience bu
 ---
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=codesmith-official&theme=github_dark_dimmed)
-![](https://nirzak-streak-stats.vercel.app/?user=codesmith-official&theme=github_dark_dimmed)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=codesmith-official&theme=github_dark_dimmed&layout=compact)
+## ![](https://github-readme-stats.vercel.app/api?username=codesmith-official&theme=github_dark_dimmed)
+## ![](https://nirzak-streak-stats.vercel.app/?user=codesmith-official&theme=github_dark_dimmed)
+## ![](https://github-readme-stats.vercel.app/api/top-langs/?username=codesmith-official&theme=github_dark_dimmed&layout=compact)
 
 ---
 
