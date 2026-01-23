@@ -77,4 +77,4 @@ I’m a results-driven Backend Developer with 7+ years of hands-on experience bu
 ---
 
 ## 🔝 Top Contributed Repositories
-![](https://github-contributor-stats.vercel.app/api?username=codesmith-official&limit=5&theme=github_dark_dimmed&combine_all_yearly_contributions=true)
+## ![](https://github-contributor-stats.vercel.app/api?username=codesmith-official&limit=5&theme=github_dark_dimmed&combine_all_yearly_contributions=true)
