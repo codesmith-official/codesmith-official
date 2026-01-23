@@ -68,7 +68,7 @@ I’m a results-driven Backend Developer with 7+ years of hands-on experience bu
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white)
 
 ---
-
+<!-- 
 ## 📊 GitHub Stats
 ## ![](https://github-readme-stats.vercel.app/api?username=codesmith-official&theme=github_dark_dimmed)
 ## ![](https://nirzak-streak-stats.vercel.app/?user=codesmith-official&theme=github_dark_dimmed)
@@ -78,3 +78,4 @@ I’m a results-driven Backend Developer with 7+ years of hands-on experience bu
 
 ## 🔝 Top Contributed Repositories
 ## ![](https://github-contributor-stats.vercel.app/api?username=codesmith-official&limit=5&theme=github_dark_dimmed&combine_all_yearly_contributions=true)
+-- >
