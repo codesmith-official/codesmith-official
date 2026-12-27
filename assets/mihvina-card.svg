@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+<title id="title">MihViNa Sarees</title><desc id="desc">Original gold textile-inspired ornamental artwork on crimson silk.</desc>
+<defs><linearGradient id="silk" x1="0" x2="1"><stop stop-color="#3d101e"/><stop offset="0.7" stop-color="#681b38"/><stop offset="1" stop-color="#300e1b"/></linearGradient><pattern id="motif" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M21 5 29 21 21 37 13 21Z" fill="none" stroke="#cfa65d" stroke-width="1.3" opacity=".36"/><circle cx="21" cy="21" r="2" fill="#e0c082" opacity=".5"/></pattern></defs>
+<rect x=".5" y=".5" width="999" height="189" rx="15" fill="url(#silk)" stroke="#b98c50"/><rect x="622" y="13" width="364" height="164" rx="10" fill="url(#motif)"/>
+<text x="39" y="39" font-size="14" font-weight="700" font-family="monospace" letter-spacing="2" fill="#e6bb76">02 / INTERACTIVE WEB EXPERIENCE</text>
+<text x="39" y="99" font-size="48" font-weight="700" font-family="Georgia, serif" fill="#ffeed0">MihViNa Sarees</text>
+<text x="41" y="132" font-size="20" font-family="Arial, Helvetica, sans-serif" fill="#e4c9b0">A cinematic silk concept showroom.</text><rect x="40" y="147" width="137" height="26" rx="13" fill="#784623" stroke="#e7c07c"/><text x="108" y="165" text-anchor="middle" font-size="12" font-family="monospace" font-weight="700" fill="#fff0d0">LIVE DEMO</text>
+<path d="M731 167V85c0-48 34-73 73-73s73 25 73 73v82" fill="#3d1021" fill-opacity=".9" stroke="#e1b770" stroke-width="3"/><path d="M744 166V88c0-43 28-64 60-64s60 21 60 64v78" fill="none" stroke="#cfa65d" stroke-width="1.6"/>
+<g stroke="#ddb677" stroke-width="2" fill="none"><path d="M804 53c-28 28-36 51 0 92 36-41 28-64 0-92Z"/><path d="M804 61c16 28 15 44 0 75-15-31-16-47 0-75Z"/><path d="M804 73v52M788 100l16 16 16-16M778 159h52"/></g></svg>

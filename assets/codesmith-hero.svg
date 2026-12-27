@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" role="img" aria-labelledby="title desc">
+<title id="title">CodeSmith — Divyang Patel</title><desc id="desc">Emerald and graphite portfolio masthead with an original geometric code emblem.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C29"/><stop offset="1" stop-color="#07131A"/></linearGradient><linearGradient id="mint" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#6EE7B7"/><stop offset="1" stop-color="#B4F5D8"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6EE7B7" stroke-width="1" opacity=".09"/></pattern></defs>
+<rect x=".5" y=".5" width="999" height="283" rx="22" fill="url(#bg)" stroke="#354655"/><rect x="656" y="20" width="322" height="244" rx="15" fill="url(#grid)"/>
+<path d="M48 49h24" stroke="#6EE7B7" stroke-width="3" stroke-linecap="round"/>
+<text x="85" y="54" fill="#A6ECCD" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="2">CODESMITH / ENGINEERING</text>
+<text x="48" y="126" fill="#F2FAF7" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Build with intent.</text>
+<text x="48" y="171" fill="#9BB6C5" font-family="Arial, Helvetica, sans-serif" font-size="23">Secure systems. Thoughtful digital experiences.</text>
+<path d="M48 202H590" stroke="#5C7784" stroke-opacity=".48"/><circle cx="55" cy="232" r="5" fill="#6EE7B7"/>
+<text x="71" y="238" fill="#D5E1E5" font-family="monospace" font-size="16" letter-spacing="1">DIVYANG PATEL / FULL-STACK DEVELOPER</text>
+<g fill="none" stroke="#456672" stroke-width="2" stroke-linejoin="round"><path d="M817 40 919 98v88l-102 58-102-58V98Z"/><path d="M817 58 901 107v70l-84 49-84-49v-70Z"/><path d="M715 98 817 156 919 98M817 156v88M733 107 817 155 901 107" opacity=".62"/></g>
+<g fill="none" stroke="url(#mint)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="m788 116-29 26 29 26"/><path d="m846 116 29 26-29 26"/><path d="m828 104-22 76"/></g><g fill="#6EE7B7"><circle cx="817" cy="40" r="4"/><circle cx="919" cy="98" r="4"/><circle cx="715" cy="186" r="4"/><circle cx="817" cy="244" r="4"/></g></svg>
