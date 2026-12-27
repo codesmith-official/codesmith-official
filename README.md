@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/codesmith-hero.svg" alt="CodeSmith - Build with intent. Divyang Patel, full-stack developer." width="100%"/>
+  <img src="assets/workshop-slate-aurora.gif" alt="CodeSmith Workshop: animated example of API development, database flow and deployment workflow with technology toolkit and featured projects." width="100%"/>
 </p>
 
 # Hi, I'm Divyang Patel.
 
-**Backend-focused Full-Stack Developer · 7+ years of hands-on experience · Vadodara, India**
+**Full-Stack Developer · 7+ years of hands-on experience · Vadodara, India**
 
 I design and ship high-performance web applications, scalable backend systems and reliable REST APIs using Node.js, Express, NestJS, MongoDB, PostgreSQL and AWS. I specialize in secure authentication, database design, clean architecture and cloud-ready engineering.
 
@@ -14,7 +14,7 @@ React and Next.js are a strong part of my frontend toolkit, supporting full-stac
 
 ## 01 / Featured work
 
-[![BranchMint by CodeSmith - branch-aware, local-first dependency maintenance](assets/branchmint-card.svg)](https://github.com/codesmith-official/branchmint)
+### [BranchMint by CodeSmith](https://github.com/codesmith-official/branchmint)
 
 A local-first, branch-aware dependency maintenance tool for developers and AI-assisted coding. Review available dependency updates and stay in control of the exact changes you approve.
 
@@ -22,7 +22,7 @@ A local-first, branch-aware dependency maintenance tool for developers and AI-as
 
 [Explore BranchMint →](https://github.com/codesmith-official/branchmint)
 
-[![MihViNa Sarees - interactive silk concept showroom](assets/mihvina-card.svg)](https://mihvina-sarees.vercel.app)
+### [MihViNa Sarees](https://mihvina-sarees.vercel.app)
 
 An interactive silk saree concept showroom exploring cinematic transitions, 3D textile experiences and premium visual storytelling on the web.
 
@@ -34,8 +34,8 @@ An interactive silk saree concept showroom exploring cinematic transitions, 3D t
 
 | Area | Technologies |
 | :--- | :--- |
-| **Backend & APIs** | Node.js · TypeScript · NestJS · Express.js · PHP · Laravel · CodeIgniter · REST APIs · JWT · Socket.IO |
-| **Databases & data** | PostgreSQL · MySQL · MongoDB · SQLite · Supabase · Prisma |
+| **Backend & APIs** | Node.js · TypeScript · NestJS · Express.js · PHP · Laravel · CodeIgniter · REST APIs · JWT · Socket.IO · Rust · ORDS |
+| **Databases & data** | PostgreSQL · MySQL · MongoDB · SQLite · Supabase · Prisma · Oracle Database · PL/SQL (Functions &amp; Procedures) |
 | **Frontend** | JavaScript · React · Next.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap · jQuery · Three.js |
 | **Cloud & hosting** | AWS · Google Cloud · DigitalOcean · Nginx · Apache · Netlify · Vercel |
 | **DevOps & CI/CD** | Docker · Kubernetes · Git · GitHub Actions · GitHub · GitLab · Bitbucket · SonarQube |
