@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/slate/gradient-hero.gif" alt="Divyang Patel — Full-Stack Developer, 7+ years of experience, Vadodara, India. Animated workstation showing API development, data and deployment." align="top" width="100%" /><br>
+<img src="assets/slate/gradient-hero-clean.gif" alt="Divyang Patel — Full-Stack Developer, 7+ years of experience, Vadodara, India. Animated workstation showing API development, data and deployment." align="top" width="100%" /><br>
 <a href="https://linkedin.com/in/divyang-codesmith"><img src="assets/slate/gradient-linkedin.svg" alt="LinkedIn" align="top" width="33.29%" /></a><a href="https://instagram.com/codesmith.official"><img src="assets/slate/gradient-instagram.svg" alt="Instagram" align="top" width="33.29%" /></a><a href="mailto:divyangpatel54@gmail.com"><img src="assets/slate/gradient-email.svg" alt="Email me" align="top" width="33.42%" /></a><br>
 <img src="assets/slate/gradient-about.svg" alt="I design and ship high-performance web applications, scalable backend systems and reliable REST APIs using Node.js, Express, NestJS, MongoDB, PostgreSQL and AWS. I specialize in secure authentication, database design, clean architecture and cloud-ready engineering. React and Next.js are a strong part of my frontend toolkit, supporting full-stack delivery from the first endpoint to the final deployment. I'm always learning, building and refining my approach to TypeScript, cloud infrastructure and performance optimization." align="top" width="100%" /><br>
 <img src="assets/slate/gradient-featured.svg" alt="01 / Selected builds" align="top" width="100%" /><br>
@@ -21,6 +21,6 @@
 <img src="assets/slate/gradient-explore.svg" alt="04 / Currently exploring: local-first developer tools and AI-assisted engineering; secure APIs, maintainable architecture and automation; interactive 3D web experiences and performance optimization." align="top" width="100%" /><br>
 <img src="assets/slate/gradient-activity.svg" alt="05 / GitHub activity" align="top" width="100%" /><br>
 <a href="https://github.com/codesmith-official"><img src="assets/slate/gradient-contributions.svg" alt="Contribution history" align="top" width="50%" /></a><a href="https://github.com/codesmith-official?tab=repositories"><img src="assets/slate/gradient-repos.svg" alt="All repositories" align="top" width="50%" /></a><br>
-<img src="assets/slate/gradient-footer.svg" alt="Curious by nature. Practical by design." align="top" width="100%" /><br>
+<img src="assets/slate/gradient-footer-clean.svg" alt="Curious by nature. Practical by design." align="top" width="100%" /><br>
 <a href="https://github.com/codesmith-official/codesmith-official/blob/main/assets/slate/DEVICON-LICENSE.txt"><img src="assets/slate/gradient-credits.svg" alt="Devicon artwork, MIT license. Technology marks belong to their owners." align="top" width="100%" /></a>
 </p>
